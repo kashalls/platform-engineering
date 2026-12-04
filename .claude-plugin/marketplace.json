@@ -4,6 +4,7 @@
     "name": "kashalls",
     "url": "https://github.com/kashalls"
   },
+  "description": "Claude Code skills for platform engineering on Kubernetes and OpenShift with GitOps (Flux, Argo CD).",
   "plugins": [
     {
       "name": "platform-engineering",
