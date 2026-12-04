@@ -1,13 +1,14 @@
 # Reading a registry
 
-Read a container image or an OCI chart from its registry rather than
-guessing from a tag. `crane` reads registries anonymously and prints JSON;
-`helm` covers charts when `crane` is not installed.
+Read a chart, and the images it moves, from the registry rather than
+guessing from a tag. `helm` reads OCI charts and classic Helm
+repositories; `crane` reads OCI registries anonymously and prints JSON,
+which also covers the images a chart sets by default.
 
 ## crane
 
-The `crane` commands below come from the upstream skill this one was
-adapted from and were not run here.
+These `crane` invocations have not been verified against a current
+release; check `crane <command> --help` if one fails.
 
 - `crane ls <registry>/<repo>` lists tags. `sha256-…` tags are signatures
   and attestations, not versions.

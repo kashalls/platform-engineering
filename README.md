@@ -20,7 +20,7 @@ CRD schema, or upstream source, it is quoted rather than paraphrased.
 | [`linux-networking`](skills/linux-networking/) | Connections refused or timing out, DNS oddities, resource exhaustion, systemd units failing, TLS handshakes |
 | [`observability`](skills/observability/) | Writing PromQL/LogQL, choosing what to measure, noisy or silent alerts, cardinality blowups, SLOs and error budgets |
 | [`incident-triage`](skills/incident-triage/) | Something is broken now, or you are writing the postmortem afterwards |
-| [`reviewing-pull-requests`](skills/reviewing-pull-requests/) | Judging whether a Renovate bump or manifest change is safe to merge: upstream breaking changes, what in the repo depends on it, what a render proves |
+| [`reviewing-helm-chart-updates`](skills/reviewing-helm-chart-updates/) | Judging whether a Helm chart bump or values change is safe to merge: upstream breaking changes, images the chart moves, render diffs, what in the repo depends on it |
 | [`renovate`](skills/renovate/) | Dependency update PRs are too noisy, too quiet, or updating the wrong thing |
 | [`conventional-commits`](skills/conventional-commits/) | Writing commit messages, enforcing them, wiring automated releases |
 | [`platform-mindset`](skills/platform-mindset/) | Deciding what to build, designing golden paths, escaping the ticket queue |

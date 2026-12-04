@@ -36,8 +36,9 @@ offline render.
 ## flate
 
 [flate](https://github.com/home-operations/flate) renders Flux HelmReleases
-offline from the repository's own Flux objects. These invocations come
-from the upstream skill and were not run here:
+offline from the repository's own Flux objects. These invocations have
+not been verified against a current release; check `flate --help` if one
+fails:
 
 ```
 flate diff hr <name> --base origin/main --path <manifests>/<namespace> --no-progress -o diff
