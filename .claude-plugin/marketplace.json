@@ -1,0 +1,15 @@
+{
+  "name": "platform-engineering",
+  "owner": {
+    "name": "kashalls",
+    "url": "https://github.com/kashalls"
+  },
+  "description": "Claude Code skills for platform engineering on Kubernetes and OpenShift with GitOps (Flux, Argo CD).",
+  "plugins": [
+    {
+      "name": "platform-engineering",
+      "source": "./",
+      "description": "Troubleshooting and authoring skills for platform engineering: Kubernetes, OpenShift, Flux, Argo CD, Kyverno, Linux & networking, observability, incident triage/RCA, Helm chart update review, Renovate, Conventional Commits, and platform mindset."
+    }
+  ]
+}
